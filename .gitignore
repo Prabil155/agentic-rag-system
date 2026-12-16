@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+
+
+# Private PDF documents
+data/pdf/
+
+# ChromaDB vector database
+data/vector_store/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

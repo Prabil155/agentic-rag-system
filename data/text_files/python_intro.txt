@@ -1,0 +1,23 @@
+
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science
+that focuses on creating machines capable of performing tasks
+that typically require human intelligence.
+
+Machine Learning is a subset of Artificial Intelligence.
+It enables computers to learn patterns from data without
+being explicitly programmed for every task.
+
+Deep Learning is a subset of Machine Learning that uses
+artificial neural networks with multiple layers to learn
+complex patterns.
+
+Natural Language Processing (NLP) allows computers to
+understand, interpret, and generate human language.
+
+Retrieval-Augmented Generation (RAG) is an AI technique
+that combines information retrieval with text generation.
+It allows Large Language Models to retrieve relevant
+information from external knowledge sources before
+generating an answer.
